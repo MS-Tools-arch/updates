@@ -1,6 +1,6 @@
 # MS Auto Shutdown: privacy
 
-[العربية](#ms-auto-shutdown-الخصوصية)
+[العربية](#خصوصية-ms-auto-shutdown)
 
 Last changed: 23 December 2026
 
@@ -42,7 +42,7 @@ Write to editorsultan.2026@gmail.com, or reply to your Gumroad receipt.
 
 <div dir="rtl">
 
-# MS Auto Shutdown: الخصوصية
+# خصوصية MS Auto Shutdown
 
 آخر تعديل: 23 ديسمبر 2026
 
@@ -72,7 +72,7 @@ Write to editorsultan.2026@gmail.com, or reply to your Gumroad receipt.
 
 نسخة متجر مايكروسوفت: احذفها من ويندوز، فيُحذف معها كل ما احتفظت به على ذلك الجهاز.
 
-نسخة Gumroad: يترك الحذف هذه الملفات الصغيرة على جهازك، حتى لا تحتاج إلى تفعيل جديد إذا ثبّتها مرة أخرى. ولحذفها أيضًا، احذف المجلد `%LOCALAPPDATA%\MS Tools\MS Auto Shutdown`.
+نسخة Gumroad: يترك الحذف هذه الملفات الصغيرة على جهازك، حتى لا تحتاج إلى تفعيل جديد إذا ثبّتها مرة أخرى. ولحذفها أيضًا، احذف المجلد <code dir="ltr">%LOCALAPPDATA%\MS Tools\MS Auto Shutdown</code>.
 
 يحتفظ Gumroad بسجل عملية الشراء. رُدّ على رسالة الإيصال من Gumroad وستساعدك MS Tools في ذلك.
 
